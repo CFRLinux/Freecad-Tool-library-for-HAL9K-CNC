@@ -1,0 +1,18 @@
+{
+  "attribute": {},
+  "id": "4mm-EM-F2",
+  "name": "4mm Endmill ",
+  "parameter": {
+    "Chipload": "20,00 \u00b5m",
+    "CuttingEdgeHeight": "12,00 mm",
+    "Diameter": "4,00 mm",
+    "Flutes": 2,
+    "Length": "51,00 mm",
+    "Material": "HSS",
+    "ShankDiameter": "6,00 mm",
+    "SpindleDirection": "Forward"
+  },
+  "shape": "endmill.fcstd",
+  "shape-type": "Endmill",
+  "version": 2
+}

@@ -1,0 +1,54 @@
+{
+  "label": "HAP9K",
+  "tools": [
+    {
+      "nr": 6,
+      "path": "4mm-EM-F4.fctb"
+    },
+    {
+      "nr": 1,
+      "path": "1,5mm-EM-F2.fctb"
+    },
+    {
+      "nr": 3,
+      "path": "2,5mm-EM-F4.fctb"
+    },
+    {
+      "nr": 4,
+      "path": "3mm-EM-F2.fctb"
+    },
+    {
+      "nr": 7,
+      "path": "4mm-EM-F2.fctb"
+    },
+    {
+      "nr": 20,
+      "path": "2mm-BE-R1-F2.fctb"
+    },
+    {
+      "nr": 21,
+      "path": "4mm-BE-R2-F2.fctb"
+    },
+    {
+      "nr": 22,
+      "path": "6mm_Ball_End.fctb"
+    },
+    {
+      "nr": 31,
+      "path": "4mm-90GM-F3.fctb"
+    },
+    {
+      "nr": 30,
+      "path": "4mm-60GM-F3.fctb"
+    },
+    {
+      "nr": 8,
+      "path": "5mm_Endmill.fctb"
+    },
+    {
+      "nr": 9,
+      "path": "6mm-EM-F4.fctb"
+    }
+  ],
+  "version": 1
+}

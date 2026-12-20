@@ -1,0 +1,18 @@
+{
+  "attribute": {},
+  "id": "3mm-EM-F2",
+  "name": "3mm Endmill",
+  "parameter": {
+    "Chipload": "30,00 \u00b5m",
+    "CuttingEdgeHeight": "5,00 mm",
+    "Diameter": "3,00 mm",
+    "Flutes": 2,
+    "Length": "49,00 mm",
+    "Material": "HSS",
+    "ShankDiameter": "6,00 mm",
+    "SpindleDirection": "Forward"
+  },
+  "shape": "endmill.fcstd",
+  "shape-type": "Endmill",
+  "version": 2
+}

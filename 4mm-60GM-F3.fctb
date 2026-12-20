@@ -1,0 +1,20 @@
+{
+  "attribute": {},
+  "id": "4mm-60GM-F3",
+  "name": "60 Grade end mill",
+  "parameter": {
+    "Chipload": "30,00 \u00b5m",
+    "CuttingEdgeLength": "14,00 mm",
+    "Diameter": "4,00 mm",
+    "Flutes": 3,
+    "Length": "41,00 mm",
+    "Material": "HSS",
+    "Pitch": "0,00 mm",
+    "ShankDiameter": "4,00 mm",
+    "SpindleDirection": "Forward",
+    "TipAngle": "60,00\u00b0"
+  },
+  "shape": "tap.fcstd",
+  "shape-type": "Tap",
+  "version": 2
+}

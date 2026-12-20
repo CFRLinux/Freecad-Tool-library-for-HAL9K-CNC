@@ -1,0 +1,18 @@
+{
+  "attribute": {},
+  "id": "5mm_Endmill",
+  "name": "5mm Endmill",
+  "parameter": {
+    "Chipload": "50,00 \u00b5m",
+    "CuttingEdgeHeight": "21,00 mm",
+    "Diameter": "5,00 mm",
+    "Flutes": 4,
+    "Length": "57,00 mm",
+    "Material": "HSS",
+    "ShankDiameter": "6,00 mm",
+    "SpindleDirection": "Forward"
+  },
+  "shape": "endmill.fcstd",
+  "shape-type": "Endmill",
+  "version": 2
+}

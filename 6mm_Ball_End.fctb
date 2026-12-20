@@ -1,0 +1,18 @@
+{
+  "attribute": {},
+  "id": "6mm_Ball_End",
+  "name": "6mm Ball End R3",
+  "parameter": {
+    "Chipload": "60,00 \u00b5m",
+    "CuttingEdgeHeight": "14,00 mm",
+    "Diameter": "6,00 mm",
+    "Flutes": 2,
+    "Length": "80,00 mm",
+    "Material": "HSS",
+    "ShankDiameter": "6,00 mm",
+    "SpindleDirection": "Forward"
+  },
+  "shape": "ballend.fcstd",
+  "shape-type": "Ballend",
+  "version": 2
+}

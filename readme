@@ -1,10 +1,9 @@
-
+Jeg har lavet en lille samling af tools til FreeCAD,
+ud fra hvad vi har af tools, til vores CNC maskine i HAL9K
 
 ***.fctb filerne placeres i 
 ~/.local/share/FreeCAD/v1-1/CamAssets/Tools/Bit
 det kan dog være at andet sted afhængig af version, og OS
-
-
 
 Hal9K CNC tool.fctl skal placeres i 
 ~/.local/share/FreeCAD/v1-1/CamAssets/Tools/Library
